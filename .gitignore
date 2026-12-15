@@ -1,0 +1,40 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.iml
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+frontend/.env.local
+frontend/.env.*.local
+backend/.env
+backend/.env.*
+
+# Dependencies / builds
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.turbo/
+frontend/coverage/
+frontend/.vercel/
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Local docs (per project decision)
+docs/
+
+# Misc
+*.swp
+*.swo
+*.tmp
+.tmp/
+coverage/

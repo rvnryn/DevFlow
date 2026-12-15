@@ -1,0 +1,14 @@
+"use client";
+
+import { useEffect } from "react";
+
+export function SwRegister() {
+  useEffect(() => {
+    if (!("serviceWorker" in navigator) || process.env.NODE_ENV !== "production") return;
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      // Ignore registration failures; app should continue to work online.
+    });
+  }, []);
+
+  return null;
+}
